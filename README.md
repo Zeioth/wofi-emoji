@@ -1,13 +1,15 @@
-# wofi-emoji 🥞
+# wofi-emoji
 
-Simple emoji selector for Wayland using [wofi](https://cloudninja.pw/docs/wofi.html) that relies on [wtype](https://github.com/atx/wtype) and [wl-clipboard](https://github.com/bugaevc/wl-clipboard).
+Search for an emoji by name on Wayland. [wofi](https://cloudninja.pw/docs/wofi.html) filters the list. [wtype](https://github.com/atx/wtype) types your selection, and [wl-clipboard](https://github.com/bugaevc/wl-clipboard) keeps it ready to paste.
 
-![Screenshot of wofi-emoji in action](https://i.imgur.com/8XiUoh6.png)
+![The bundled grinning face entry passes from search to typing and clipboard](docs/demo.webp)
+
+Type `grinning face` and choose 😀. [See the picker](https://i.imgur.com/8XiUoh6.png).
 
 ## Installation
 Download the [wofi-emoji](https://github.com/Zeioth/wofi-emoji/raw/master/wofi-emoji) script and make it executable:
 ```sh
-sudo chmod +x path/to/wofi-emoji
+chmod +x path/to/wofi-emoji
 ```
 
 ## Usage with Sway
@@ -44,7 +46,7 @@ bind = $mainMod, E, exec, ~/Build/wofi-emoji/wofi-emoji --matching multi-contain
 * Current maintainer: [Zeioth](https://github.com/Zeioth)
 * Built on: [emojilib](https://github.com/muan/emojilib)
 
-## 🌟 Support the Project
+## Support the Project
 
 Star this repository and vote for the [AUR package](https://aur.archlinux.org/packages/wofi-emoji) to increase the visibility of the project.
 
